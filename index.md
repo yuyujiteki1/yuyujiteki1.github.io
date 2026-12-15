@@ -9,3 +9,4 @@ title: アプリ一覧
 | Reversi Coach | [サポート](reversi-coach/) | [ポリシー](reversi-coach/privacy.html) |
 | チェスせんせい | [サポート](chess-sensei/) | [ポリシー](chess-sensei/privacy.html) |
 | リバーシせんせい | [サポート](reversi-sensei/) | [ポリシー](reversi-sensei/privacy.html) |
+| しょうぎせんせい | [サポート](shogi-sensei/) | [ポリシー](shogi-sensei/privacy.html) |
